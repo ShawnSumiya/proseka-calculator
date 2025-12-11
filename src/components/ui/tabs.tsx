@@ -62,10 +62,10 @@ export function TabsTrigger({ value, children, className }: TabsTriggerProps) {
   return (
     <button
       className={cn(
-        'inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-navy transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden',
+        'inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-navy transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden',
         isActive
-          ? 'gradient-gold text-navy shadow-lg scale-105'
-          : 'text-gray-300 hover:bg-navy hover:text-gold hover:shadow-md',
+          ? 'gradient-mint text-navy shadow-lg scale-105'
+          : 'text-gray-300 hover:bg-navy hover:text-mint hover:shadow-md',
         className
       )}
       onClick={() => context.onValueChange(value)}
@@ -89,7 +89,7 @@ export function TabsContent({ value, children, className }: TabsContentProps) {
   if (context.value !== value) return null
 
   return (
-    <div className={cn('mt-4 ring-offset-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2', className)}>
+    <div className={cn('mt-4 ring-offset-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2', className)}>
       {children}
     </div>
   )

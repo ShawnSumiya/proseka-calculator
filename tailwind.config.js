@@ -12,10 +12,10 @@ export default {
           dark: '#0a0f1f',
           light: '#1e293b',
         },
-        gold: {
-          DEFAULT: '#fbbf24',
-          light: '#fcd34d',
-          dark: '#f59e0b',
+        mint: {
+          DEFAULT: '#33CCBB',
+          light: '#5DD5C7',
+          dark: '#2AB3A3',
         },
       },
     },

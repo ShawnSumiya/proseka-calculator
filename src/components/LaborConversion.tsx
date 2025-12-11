@@ -24,8 +24,8 @@ export function LaborConversion({
   }, [requiredYen, hourlyWage])
 
   return (
-    <div className="gradient-card rounded-xl border border-gold/30 p-6 backdrop-blur-sm card-glow">
-      <h3 className="text-xl font-semibold text-gold mb-4 text-shadow-gold">現実の労働換算</h3>
+    <div className="gradient-card rounded-xl border border-mint/30 p-6 backdrop-blur-sm card-glow">
+      <h3 className="text-xl font-semibold text-mint mb-4 text-shadow-mint">現実の労働換算</h3>
       
       {/* 時給入力 */}
       <div className="mb-4">
@@ -36,7 +36,7 @@ export function LaborConversion({
           type="number"
           value={hourlyWage}
           onChange={(e) => onHourlyWageChange(Number(e.target.value))}
-          className="w-full px-4 py-2 bg-navy border border-gold/30 rounded-md text-gray-100 focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent focus:shadow-lg focus:shadow-gold/20 transition-all"
+          className="w-full px-4 py-2 bg-navy border border-mint/30 rounded-md text-gray-100 focus:outline-none focus:ring-2 focus:ring-mint focus:border-transparent focus:shadow-lg focus:shadow-mint/20 transition-all"
           min="1"
         />
       </div>
@@ -45,18 +45,18 @@ export function LaborConversion({
       <div className={`gradient-card rounded-lg border-2 p-6 card-glow relative overflow-hidden ${
         laborData.isHighCost
           ? 'border-red-500/70 ring-2 ring-red-500/50'
-          : 'border-gold/50 ring-2 ring-gold/30'
+          : 'border-mint/50 ring-2 ring-mint/30'
       }`}>
         <div className={`absolute inset-0 bg-gradient-to-br ${
           laborData.isHighCost
             ? 'from-red-900/40 via-red-900/20 to-transparent'
-            : 'from-gold/10 via-gold/5 to-transparent'
+            : 'from-mint/10 via-mint/5 to-transparent'
         }`}></div>
         <div className="relative z-10">
           {laborData.isHighCost && (
             <div className="flex items-center gap-2 mb-4 text-red-400">
               <AlertTriangle className="h-5 w-5 animate-pulse" />
-              <span className="font-bold text-lg text-shadow-gold">警告: 高額な支出が予想されます</span>
+              <span className="font-bold text-lg text-shadow-mint">警告: 高額な支出が予想されます</span>
             </div>
           )}
           
@@ -65,8 +65,8 @@ export function LaborConversion({
               laborData.isHighCost ? 'text-red-300' : 'text-gray-300'
             }`}>
               <span className="font-semibold">労働換算: </span>
-              <span className={`font-bold text-2xl text-shadow-gold ${
-                laborData.isHighCost ? 'text-red-400' : 'text-gold'
+              <span className={`font-bold text-2xl text-shadow-mint ${
+                laborData.isHighCost ? 'text-red-400' : 'text-mint'
               }`}>
                 {laborData.laborHours.toFixed(1)}
               </span>
@@ -77,8 +77,8 @@ export function LaborConversion({
               laborData.isHighCost ? 'text-red-300' : 'text-gray-300'
             }`}>
               <span className="font-semibold">必要金額: </span>
-              <span className={`font-bold text-2xl text-shadow-gold ${
-                laborData.isHighCost ? 'text-red-400' : 'text-gold'
+              <span className={`font-bold text-2xl text-shadow-mint ${
+                laborData.isHighCost ? 'text-red-400' : 'text-mint'
               }`}>
                 ¥{requiredYen.toLocaleString()}
               </span>
