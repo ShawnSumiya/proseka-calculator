@@ -1,6 +1,6 @@
 {
-  "name": "あんスタ！推し活計算機",
-  "short_name": "あんスタ！推し活計算機",
+  "name": "プロセカ計算ツール",
+  "short_name": "プロセカ計算ツール",
   "start_url": ".",
   "scope": "/",
   "display": "standalone",
